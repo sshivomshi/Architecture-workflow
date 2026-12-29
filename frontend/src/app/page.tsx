@@ -8,7 +8,7 @@ export default function LandingPage() {
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
           <div className="flex items-center gap-2">
             <Compass className="h-5 w-5" />
-            <span className="text-sm font-semibold tracking-tight">Plan2BIM AI</span>
+            <span className="text-sm font-semibold tracking-tight">Direct AI</span>
           </div>
           <div className="flex items-center gap-3">
             <Link

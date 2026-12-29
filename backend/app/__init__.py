@@ -1,1 +1,1 @@
-"""Plan2BIM AI FastAPI backend package."""
+"""Direct AI FastAPI backend package."""

@@ -1,6 +1,6 @@
 # Architecture Overview
 
-Plan2BIM AI uses a **geometry-first, AI-assisted** modular architecture:
+Direct AI uses a **geometry-first, AI-assisted** modular architecture:
 
 1. **Next.js Frontend (`frontend/`)** — TypeScript + Tailwind CSS UI communicating strictly with FastAPI over REST (`/api/v1`).
 2. **FastAPI Backend (`backend/app/`)** — Handles authentication (JWT + bcrypt), organization-based authorization, project CRUD, file validation/uploads, metadata extraction, and audit events.

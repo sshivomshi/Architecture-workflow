@@ -40,7 +40,7 @@ export default function RegisterPage() {
       <div className="w-full max-w-md rounded-lg border border-line bg-surface p-8">
         <Link href="/" className="mb-6 flex items-center gap-2 text-ink">
           <Compass className="h-5 w-5" />
-          <span className="text-sm font-semibold tracking-tight">Plan2BIM AI</span>
+          <span className="text-sm font-semibold tracking-tight">Direct AI</span>
         </Link>
         <h1 className="text-xl font-semibold tracking-tight">Create your account</h1>
         <p className="mt-1 text-sm text-muted">

@@ -1,4 +1,4 @@
-"""Plan2BIM AI FastAPI application entrypoint."""
+"""Direct AI FastAPI application entrypoint."""
 
 from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -14,7 +14,7 @@ settings = get_settings()
 settings.validate_production_secrets()
 
 app = FastAPI(
-    title="Plan2BIM AI API",
+    title="Direct AI API",
     description=(
         "AI-assisted architectural drawing conversion platform. "
         "Milestone 1: Authentication, Organization RBAC, Projects, and Drawing Upload."

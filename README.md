@@ -1,4 +1,4 @@
-# Plan2BIM AI
+# Direct AI
 
 > **Geometry-first, AI-assisted architectural drawing conversion platform.**  
 > Upload 2D architectural drawings and evolve them into measurable, editable 3D and BIM starting models with transparent verification status and traceable expert review.
@@ -10,7 +10,7 @@
 ![Tests: 7 Pytest + 3 Vitest Passing](https://img.shields.io/badge/tests-7%20Pytest%20%2B%203%20Vitest-16a34a)
 
 > **Important Accuracy & Safety Disclaimer**  
-> Plan2BIM AI does **not** promise perfect automatic conversion, does **not** invent missing dimensions, and does **not** produce construction-ready or structurally approved drawings. All generated geometry must undergo qualified professional review before any construction or structural use.
+> Direct AI does **not** promise perfect automatic conversion, does **not** invent missing dimensions, and does **not** produce construction-ready or structurally approved drawings. All generated geometry must undergo qualified professional review before any construction or structural use.
 
 ---
 
@@ -20,7 +20,7 @@ Every branch below is accurately labeled with its current milestone status: **`M
 
 ```mermaid
 mindmap
-  root((Plan2BIM AI))
+  root((Direct AI))
     Frontend Next.js 15
       Live Pages M1
         Landing /

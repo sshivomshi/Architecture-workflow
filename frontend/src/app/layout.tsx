@@ -6,7 +6,7 @@ import { AuthProvider } from "@/components/AuthProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Plan2BIM AI — Architectural Drawing to BIM",
+  title: "Direct AI — Architectural Drawing to BIM",
   description:
     "Geometry-first, AI-assisted architectural drawing conversion platform. Milestone 1 foundation.",
 };

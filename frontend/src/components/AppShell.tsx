@@ -42,7 +42,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="flex h-14 items-center gap-2 border-b border-line px-5">
           <Compass className="h-5 w-5 text-ink" />
           <Link href="/dashboard" className="text-sm font-semibold tracking-tight">
-            Plan2BIM AI
+            Direct AI
           </Link>
           <span className="ml-auto rounded border border-line px-1.5 py-0.5 text-[10px] font-medium text-muted">
             M1
